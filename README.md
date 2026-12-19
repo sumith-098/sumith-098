@@ -33,7 +33,7 @@
 
 - **CineBook** — Microservices movie ticket booking platform built with Java 21, Spring Boot, Spring Cloud Gateway, JWT, MySQL, and React.
 - **Multiplayer Ludo & Social Chat** — Real-time microservices game lobby & chat app using WebSockets (STOMP/SockJS), Redis, Eureka, Feign Client, and WebRTC.
-- **Mini-Mind** — Custom Python NLP context classification engine built from scratch without external deep learning libraries.
+
 
 ---
 
